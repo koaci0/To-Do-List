@@ -3,7 +3,7 @@
 ### Solat
 - [X] Asar
 - [x] Maghrib
-- [ ] isyak
+- [x] isyak
 
 ### Quran
 - [X] Al Baqarah 2 pages
