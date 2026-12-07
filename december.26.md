@@ -1,7 +1,7 @@
 ### 📝 7/11/26 MONDAY
 
 ### Misc
-- [ ] Clean room
+- [x] Clean room
 
 ### Fitness
 - [x] Push ups 10x2
@@ -9,8 +9,8 @@
 
 ---
 
-### 📝 7/12/26 MONDAY
+### 📝 9/12/26 WEDNESDAY
 
 ### Mythos Web
-- [X] Organize brain
+- [ ] Carlos Sainz website
 
