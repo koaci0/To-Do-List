@@ -12,7 +12,7 @@
 ### 📝 8/11/26 TUESDAY
 
 ### Morning
-
+- [x] Push ups 5x4
 
 ### Afternoon
 - [x] Zuhr
