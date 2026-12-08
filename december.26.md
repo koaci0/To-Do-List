@@ -13,13 +13,14 @@
 
 ### Morning
 - [x] Push ups 5x4
+- [x] Squats 5x4
 
 ### Afternoon
 - [x] Zuhr
 
 ### Night
 
-### Misc
+### Late Night
 
 ---
 
