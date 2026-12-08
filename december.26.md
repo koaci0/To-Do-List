@@ -9,6 +9,20 @@
 
 ---
 
+### 📝 8/11/26 TUESDAY
+
+### Morning
+
+
+### Afternoon
+- [x] Zuhr
+
+### Night
+
+### Misc
+
+---
+
 ### 📝 9/12/26 WEDNESDAY
 
 ### Mythos Web
